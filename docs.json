@@ -1,9 +1,9 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Mint Starter Kit",
+  "name": "Documentació controlAVPC",
   "colors": {
-    "primary": "#16A34A",
+    "primary": "#d97706",
     "light": "#07C983",
     "dark": "#15803D"
   },
@@ -66,6 +66,13 @@
             ]
           }
         ]
+      }
+    ],
+    "languages": [
+      {
+        "language": "es",
+        "default": true,
+        "href": "https://dashboard.mintlify.com/controlavpc"
       }
     ],
     "global": {
